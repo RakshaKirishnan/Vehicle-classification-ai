@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI';
+            background: linear-gradient(135deg, #020617, #0f172a);
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 40px;
+            background: rgba(30,41,59,0.6);
+            backdrop-filter: blur(10px);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .container {
+            padding: 40px;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(30,41,59,0.75);
+            backdrop-filter: blur(15px);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        .title {
+            color: #38bdf8;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div>🚗 Vehicle AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/upload">Upload</a>
+        <a href="/live">Live</a>
+        <a href="/engineering">Engineering</a>
+    </div>
+</nav>
+
+<div class="container">
+
+<h1>📘 About This Project</h1>
+
+<div class="card">
+    <div class="title">🚀 Overview</div>
+    <p>
+        This system performs vehicle classification using Deep Learning and supports both
+        image upload and real-time camera detection. It integrates a confidence-based
+        decision layer for better prediction interpretation.
+    </p>
+</div>
+
+<div class="card">
+    <div class="title">⚡ Features</div>
+    <ul>
+        <li>Upload image classification</li>
+        <li>Live camera detection (real-time)</li>
+        <li>Audio feedback (speech + ambulance siren)</li>
+        <li>Confidence-based decision system</li>
+        <li>Interactive UI with animations</li>
+    </ul>
+</div>
+
+<div class="card">
+    <div class="title">📁 Dataset</div>
+    <p>
+        Data collected from Kaggle and Zenodo to ensure diversity.
+    </p>
+    <ul>
+        <li>Total Images: ~2000+</li>
+        <li>Classes: Car, Bike, Truck, Bus, Ambulance</li>
+        <li>Ambulance treated as priority class</li>
+    </ul>
+</div>
+
+<div class="card">
+    <div class="title">🧹 Preprocessing</div>
+    <ul>
+        <li>Resize to 224×224</li>
+        <li>Normalization (0–1 scaling)</li>
+        <li>Augmentation (flip, rotation, zoom)</li>
+        <li>Dataset cleaning</li>
+    </ul>
+</div>
+
+<div class="card">
+    <div class="title">👥 Team</div>
+    <p>
+        Tamil Geeks<br>
+        Dhanush, Maha Mithra, Mohan Babu, Raksha
+    </p>
+</div>
+
+</div>
+
+</body>
+</html>
